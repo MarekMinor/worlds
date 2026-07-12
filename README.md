@@ -17,3 +17,7 @@ Day zero. The `.worlds` format — four node kinds, five laws, one compile funct
 ## Lineage
 
 Fifth implementation of a research project running since 2017 (worlds-zero, worlds-b, worlds-c, worlds-d — private). The prior work proved the model; this repo adds the two missing organs: mutation with validation, and an AI front-end.
+
+## License
+
+[CC BY 4.0](LICENSE).

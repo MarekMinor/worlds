@@ -2,7 +2,7 @@
 
 **Version:** 0.1 (draft) · **Status:** Request for comments · **Date:** July 2026
 **Author:** Marek Minor, from the Worlds research project (2017–2023). Drafted with an AI pair.
-**License:** [choose – CC BY 4.0 recommended for this document, MIT for reference code]
+**License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ---
 
