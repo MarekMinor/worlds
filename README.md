@@ -12,7 +12,7 @@ Change a rule once, and everything that should change changes everywhere — not
 
 ## Status
 
-Day zero. The `.worlds` format — four node kinds, five laws, one compile function — is specified in [SPEC.md](SPEC.md) (v0.1 draft). It distills a working 2022–2023 prototype (worlds-d), whose original model and compile algorithm are recorded in [docs/prototype-notes.md](docs/prototype-notes.md). No implementation exists yet.
+Day zero. The `.worlds` format — four node kinds, five laws, one compile function — is specified in [SPEC.md](SPEC.md) (v0.1 draft). It distills a working 2022–2023 prototype (worlds-d). No implementation exists yet.
 
 ## Lineage
 
